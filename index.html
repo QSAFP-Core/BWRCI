@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BWRCI — The Better World Regulatory Coalition Inc. · The SRO Hub</title>
-  <meta name="description" content="BWRCI is the self-regulatory organization for thefinalsay.org, OCUP.ai, the Quorum Validator Network, AiCOMSCI.org, PieLogic.com and DigiPie.com. Because the wealth of nations belongs to the people of each nation, first." />
+  <meta name="description" content="BWRCI is the self-regulatory organization for thefinalsay.org, OCUP.ai, the Quorum Validator Network, AiCOMSCI.org, PieLogic.com, DigiPie.com, the CYBERG™ Movement, VTCNZE and Talkspresso. Because the wealth of nations belongs to the people of each nation, first." />
   <meta property="og:title" content="BWRCI — The SRO Hub" />
-  <meta property="og:description" content="One coalition. Six charters. Humanity keeps the final say. 🎯" />
+  <meta property="og:description" content="One coalition. Nine charters. Humanity keeps the final say. 🎯" />
   <meta property="og:image" content="https://bwrci.org/bwrci-emblem.jpg" />
   <meta property="og:url" content="https://bwrci.org/" />
   <meta property="og:type" content="website" />
@@ -54,12 +54,13 @@
     .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:1.25rem;letter-spacing:.2em;font-weight:600;white-space:nowrap}
     .brand img{width:34px;height:auto}
     .brand em{font-style:italic;letter-spacing:.04em;color:var(--gold);font-weight:500;font-size:1.05rem}
-    .nav-links{display:flex;align-items:center;gap:26px;font-size:.92rem;font-weight:400}
-    .nav-links a{color:var(--dim);transition:color .2s}
+    .nav-links{display:flex;align-items:center;gap:20px;font-size:.88rem;font-weight:400}
+    .nav-links a{color:var(--dim);transition:color .2s;white-space:nowrap}
+    @media (max-width:1560px) and (min-width:1321px){.brand em{display:none}}
     .nav-links a:hover{color:var(--white)}
     .nav-cta{background:var(--gold-grad);color:#1a1206 !important;font-weight:600;padding:9px 20px;border-radius:999px}
     .burger{display:none;background:none;border:1px solid var(--line);color:var(--white);font-size:1.2rem;width:42px;height:42px;border-radius:8px;cursor:pointer}
-    @media (max-width:1080px){
+    @media (max-width:1320px){
       .burger{display:block}
       .nav-links{position:absolute;top:74px;right:16px;left:16px;flex-direction:column;align-items:stretch;gap:0;background:rgba(0,10,30,0.97);border:1px solid var(--line);border-radius:var(--r-lg);padding:10px;display:none}
       .nav-links.open{display:flex}
@@ -202,6 +203,61 @@
     .cy-cta-row{margin-top:30px}
     .cy-cta{display:inline-flex;align-items:center;gap:10px;background:var(--gold-grad);color:#1a1206;font-weight:600;font-size:.95rem;padding:12px 24px;border-radius:999px;box-shadow:0 10px 36px rgba(212,175,95,0.4);white-space:nowrap}
     @media (max-width:600px){.cyberg-ed{padding:90px 0 80px}.cy-banner{margin-top:36px}.cy-cta{font-size:.85rem;padding:11px 20px;white-space:normal}}
+
+    /* VII — CYBERG movement (centered charter) */
+    .cy-charter{text-align:center}
+    .cy-charter .charter-meta{justify-content:center}
+    .cy-charter .charter-copy-c{max-width:860px;margin:0 auto}
+    .cy-charter .charter-copy-c>p{color:var(--dim);font-size:1.06rem;margin-bottom:14px}
+    .cy-charter .charter-copy-c>p strong{color:var(--white);font-weight:500}
+    .cy-eq{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 6px;font-family:var(--serif);font-size:clamp(1.15rem,2.2vw,1.55rem)}
+    .cy-eq span{border:1px solid var(--line);border-radius:999px;padding:6px 18px;background:var(--panel)}
+    .cy-eq b{color:var(--gold);font-weight:600}
+    .cy-eq .res{border-color:rgba(241,215,143,0.55);color:var(--gold-hi);font-style:italic}
+    .cy-charter .sro-line{text-align:left;max-width:860px;margin:30px auto 0}
+
+    /* VIII — VTCNZE tower */
+    .vt{--tl:#5ff0dc}
+    .vt .charter-no,.vt .charter-role{color:var(--tl)}
+    .vt .charter-title em{color:#9efff0}
+    .vt-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0 28px}
+    .vt-stats div{background:rgba(95,240,220,0.05);border:1px solid rgba(95,240,220,0.2);border-radius:var(--r);padding:14px 16px}
+    .vt-stats b{display:block;font-family:var(--serif);font-size:1.75rem;color:var(--tl);line-height:1;font-weight:700}
+    .vt-stats span{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(95,240,220,0.7)}
+    .btn-teal{background:linear-gradient(135deg,#9efff0,#3fd6c1);color:#021a17;box-shadow:0 10px 36px rgba(95,240,220,0.25)}
+    .btn-teal:hover{transform:translateY(-2px)}
+    .tower-wrap{position:relative;height:auto;display:flex;align-items:flex-end;justify-content:center;gap:26px}
+    .tower-wrap::before{content:'';position:absolute;inset:auto 0 0 0;height:60%;background:radial-gradient(ellipse at 50% 100%, rgba(95,240,220,0.16), transparent 70%)}
+    .tower{position:relative;display:flex;flex-direction:column-reverse;gap:4px;padding:8px;border:1px solid rgba(95,240,220,0.35);border-radius:10px 10px 4px 4px;background:rgba(2,20,24,0.8);box-shadow:0 0 60px rgba(95,240,220,0.12)}
+    .tower i{display:block;width:100%;height:14px;border-radius:3px;background:rgba(95,240,220,0.12);border:1px solid rgba(95,240,220,0.18)}
+    .tower i.on{background:linear-gradient(90deg,#3fd6c1,#9efff0);box-shadow:0 0 10px rgba(95,240,220,0.6);border-color:transparent}
+    .tower.t1{width:120px}.tower.t2{width:84px;opacity:.75}.tower.t3{width:70px;opacity:.55}
+    .tower-label{text-align:center;margin-bottom:22px}
+    .tower-label b{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:700;letter-spacing:.04em}
+    .tower-label span{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#9efff0}
+    @media (max-width:600px){.tower-wrap{height:440px;gap:14px}.tower.t1{width:96px}}
+
+    /* IX — Talkspresso session card */
+    .session{background:linear-gradient(160deg,#0b1736,#030d24);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px;box-shadow:0 30px 80px rgba(0,0,0,0.55),0 0 80px rgba(212,175,95,0.08);max-width:520px;margin:0 auto}
+    .session-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+    .live-dot{color:#ff7a7a;display:inline-flex;align-items:center;gap:7px}
+    .live-dot::before{content:'';width:8px;height:8px;border-radius:50%;background:#ff5a5a;box-shadow:0 0 10px #ff5a5a;animation:blink 1.6s infinite}
+    @keyframes blink{50%{opacity:.3}}
+    .seats{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:300px}
+    .seat{position:relative;border-radius:12px;border:1px solid var(--c,var(--line));background:radial-gradient(circle at 50% 40%, color-mix(in srgb,var(--c,#d4af5f) 18%,transparent), rgba(0,10,30,0.9) 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+    .seat.host{grid-row:span 2;--c:#d4af5f}
+    .seat b{font-family:var(--serif);font-size:1.15rem;font-weight:600}
+    .seat.host b{font-size:1.5rem;letter-spacing:.06em}
+    .seat small{font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+    .wave{display:flex;gap:3px;align-items:center;height:26px}
+    .wave i{width:3px;border-radius:2px;background:var(--c,#d4af5f);animation:wv 1.1s ease-in-out infinite}
+    .wave i:nth-child(2){animation-delay:.15s}.wave i:nth-child(3){animation-delay:.3s}.wave i:nth-child(4){animation-delay:.45s}.wave i:nth-child(5){animation-delay:.6s}
+    @keyframes wv{0%,100%{height:5px}50%{height:24px}}
+    .session-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+    .session-tags span{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--gold-hi);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+    @media (prefers-reduced-motion:reduce){.wave i,.live-dot::before{animation:none}}
+    .charter-copy>p.sro-line,.cy-charter p.sro-line{font-size:.72rem;color:var(--muted);margin-bottom:0}
+    @media (max-width:600px){.seat.host b{font-size:1.1rem}.seat b{font-size:1rem}.seat small{font-size:.5rem;letter-spacing:.08em;text-align:center}.session{padding:18px}.seats{height:260px}}
 
     /* art frames */
     .frame{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,0.55),0 0 80px rgba(212,175,95,0.08)}
@@ -365,6 +421,9 @@
       <a href="#aicomsci">Quorum</a>
       <a href="#pielogic">PieLogic</a>
       <a href="#digipie">DigiPie</a>
+      <a href="#cybergs">Cybergs</a>
+      <a href="#vtcnze">VStack</a>
+      <a href="#talkspresso">Talkspresso</a>
       <a href="https://scheduler.zoom.us/maxbruce-max-d/max_remotes" target="_blank" rel="noopener" class="nav-cta">Appointments</a>
     </nav>
   </div>
@@ -386,9 +445,9 @@
     <h1 class="hero-title"><span>Better World</span><span class="sm">Regulatory Coalition</span></h1>
     <p class="hero-sub">The SRO Hub</p>
     <p class="kicker">Self-Regulatory Organization · For the Autonomous Era</p>
-    <p class="hero-lede">Because the wealth of nations belongs to the people of each nation, first. One coalition. Six charters. Humanity keeps the final say.</p>
+    <p class="hero-lede">Because the wealth of nations belongs to the people of each nation, first. One coalition. Nine charters. Humanity keeps the final say.</p>
     <div class="hero-ctas">
-      <a href="#charters" class="btn btn-gold">Explore the Six Charters ↓</a>
+      <a href="#charters" class="btn btn-gold">Explore the Nine Charters ↓</a>
       <a href="#mandate" class="btn btn-line">What is an SRO?</a>
     </div>
   </div>
@@ -436,9 +495,9 @@
 <!-- ═════════ CHARTER INDEX ═════════ -->
 <section class="sec index" id="charters">
   <div class="wrap center rv">
-    <span class="eyebrow">The Six Charters</span>
-    <h2 class="h2">Six initiatives. <em>One mission.</em></h2>
-    <p class="lead">From the manifesto to the silicon, from the validators to the people's economy — each charter carries one part of the load.</p>
+    <span class="eyebrow">The Nine Charters</span>
+    <h2 class="h2">Nine initiatives. <em>One mission.</em></h2>
+    <p class="lead">From the manifesto to the silicon, from the validators to the people's economy and the power grid — each charter carries one part of the load.</p>
   </div>
   <div class="wrap">
     <div class="index-grid attached">
@@ -448,6 +507,9 @@
       <a class="icard rv" href="#aicomsci"><span class="roman">Charter IV</span><h3>The Quorum + One</h3><span class="dom">aicomsci.org</span><p>Allied Intelligence, assembled — five AI partners, one human keyholder.</p><span class="status s-live">Live</span><span class="go">View charter →</span></a>
       <a class="icard rv" href="#pielogic"><span class="roman">Charter V</span><h3>PieLogic</h3><span class="dom">pielogic.com</span><p>The book and publication arm — Inclusionism and the works that follow.</p><span class="status s-live">Live</span><span class="go">View charter →</span></a>
       <a class="icard rv" href="#digipie"><span class="roman">Charter VI</span><h3>DigiPie</h3><span class="dom">digipie.com</span><p>The People's Autonomous Economy, where consumption earns ownership.</p><span class="status s-soon">Coming soon</span><span class="go">View charter →</span></a>
+      <a class="icard rv" href="#cybergs"><span class="roman">Charter VII</span><h3>The CYBERG™ Movement</h3><span class="dom">cyberging.org</span><p>Human intelligence plus Allied Intelligence — raising the next generation of leaders.</p><span class="status s-live">Open to all</span><span class="go">View charter →</span></a>
+      <a class="icard rv" href="#vtcnze"><span class="roman">Charter VIII</span><h3>Vertical Stack Coalition</h3><span class="dom">verticalstack.energy · VTCNZE</span><p>Non-flammable sodium-ion storage towers for the AI-load era, with 40% for host communities.</p><span class="status s-live">Live</span><span class="go">View charter →</span></a>
+      <a class="icard rv" href="#talkspresso"><span class="roman">Charter IX</span><h3>Talkspresso</h3><span class="dom">talkspresso.com/maxbruce</span><p>Live sessions and personalized book signings with MAXBRUCE — the Quorum present.</p><span class="status s-live">Booking now</span><span class="go">View charter →</span></a>
     </div>
     <!-- IN MOTION — videos come from motion-videos.js (edit that file to swap videos) -->
     <div class="motion" id="media">
@@ -1743,18 +1805,6 @@ animate();
   </div>
 </section>
 
-<!-- ═════════ CYBERG EDUCATION ═════════ -->
-<div class="cyberg-ed" id="cyberg">
-  <div class="wrap rv">
-    <span class="eyebrow">Live sessions · The Quorum present</span>
-    <h2 class="h2">Cyberg<sup>™</sup> Education<em>The Next Generation of Leaders</em></h2>
-    <a class="cy-banner" href="https://talkspresso.com/maxbruce" target="_blank" rel="noopener" aria-label="Cyberg Education with MAXBRUCE on Talkspresso">
-      <img src="cyberg-education.jpg" alt="Cyberg network: YOU at the top, connected with five AI partners around one shared field" loading="lazy" />
-    </a>
-    <div class="cy-cta-row"><a class="cy-cta" href="https://talkspresso.com/maxbruce" target="_blank" rel="noopener">Book a Cyberg session with MAXBRUCE ↗</a></div>
-  </div>
-</div>
-
 <!-- ═════════ V — PIELOGIC ═════════ -->
 <section class="charter flip" id="pielogic">
   <div class="wrap charter-grid">
@@ -1835,6 +1885,92 @@ animate();
   </div>
 </section>
 
+<!-- ═════════ VII — THE CYBERG MOVEMENT ═════════ -->
+<section class="charter cy-charter" id="cybergs">
+  <div class="wrap">
+    <div class="charter-copy-c rv">
+      <div class="charter-meta"><span class="charter-no">Charter VII</span><a class="charter-dom" href="https://cyberging.org" target="_blank" rel="noopener">cyberging.org ↗</a><span class="status s-live">Open to all</span></div>
+      <h2 class="charter-title">The CYBERG<sup style="font-size:.35em;color:var(--gold);vertical-align:super">™</sup> Movement<em>Cyberg™ Education — The Next Generation of Leaders</em></h2>
+      <p class="charter-role">The Movement</p>
+      <p>A Cyberg is a human who thinks alongside Allied Intelligence without handing over the wheel. <strong>The human conducts; the allies augment.</strong> The movement teaches anyone — students, founders, leaders — to work this way, with humanity keeping the final say.</p>
+      <div class="cy-eq"><span>Human Intelligence</span><b>+</b><span>Allied Intelligence</span><b>=</b><span class="res">Cyberg™</span></div>
+    </div>
+    <div class="rv">
+      <a class="cy-banner" href="https://cyberging.org" target="_blank" rel="noopener" aria-label="The CYBERG Movement at cyberging.org">
+        <img src="cyberg-education.jpg" alt="Cyberg network: YOU at the top, connected with five AI partners around one shared field" loading="lazy" />
+      </a>
+      <div class="cy-cta-row" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="cy-cta" href="https://cyberging.org" target="_blank" rel="noopener">Join the movement at cyberging.org ↗</a><a class="btn btn-line btn-sm" href="https://talkspresso.com/maxbruce" target="_blank" rel="noopener">Book a Cyberg session</a></div>
+      <p class="sro-line">SRO note: Cyberg™ is MAXBRUCE's human-AI collaboration method. Allied Intelligence partners are tools in the human's hands, not authorities in their own right.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ VIII — VERTICAL STACK COALITION (VTCNZE) ═════════ -->
+<section class="charter flip vt" id="vtcnze">
+  <div class="wrap charter-grid">
+    <div class="charter-copy rv">
+      <div class="charter-meta"><span class="charter-no">Charter VIII</span><a class="charter-dom" href="https://verticalstack.energy" target="_blank" rel="noopener">verticalstack.energy ↗</a><span class="status s-live">Live</span></div>
+      <h2 class="charter-title">Vertical Stack<em>Stacking the Future of Energy</em></h2>
+      <p class="charter-role">The Power Layer · VTCNZE PBC</p>
+      <p>The Vertical Stack Technology Coalition for Near-Zero Emissions builds energy infrastructure for the AI-load era. Patent-pending <strong>V-Stack towers</strong> put non-flammable sodium-ion storage on existing urban footprints — no new land, no combustion, no years in the grid queue.</p>
+      <p>Host communities are treated as <strong>40% equity partners</strong>, flipping NIMBY to WIMBY. VerticalStack Energy is also the vehicle for CETEs to become ubiquitous.</p>
+      <div class="vt-stats">
+        <div><b>≈600 GWh</b><span>U.S. storage target</span></div>
+        <div><b>≈48 mo</b><span>Deployment timeline</span></div>
+        <div><b>40%</b><span>Community profit share</span></div>
+        <div><b>≈6 mo</b><span>Build after permits</span></div>
+      </div>
+      <div class="charter-ctas">
+        <a href="https://verticalstack.energy" target="_blank" rel="noopener" class="btn btn-teal btn-sm">Visit verticalstack.energy →</a>
+        <a href="https://scheduler.zoom.us/maxbruce-max-d/max_remotes" target="_blank" rel="noopener" class="btn btn-line btn-sm">Partner with VTCNZE</a>
+      </div>
+      <p class="sro-line">SRO note: storage, timeline and profit-share figures are program targets, not delivered results. The Chicago Pillar at South Works is a proposed flagship site.</p>
+    </div>
+    <div class="charter-art rv">
+      <div class="tower-label"><b>The Chicago Pillar</b><span>30 stories · South Works · proposed</span></div>
+      <div class="tower-wrap" aria-label="V-Stack towers charging">
+        <div class="tower t3" id="tw3"></div>
+        <div class="tower t1" id="tw1"></div>
+        <div class="tower t2" id="tw2"></div>
+      </div>
+      <p class="cap">Sodium-ion, stacked vertically, near the load · Illinois PA 104-0458 creates the policy runway</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ IX — TALKSPRESSO ═════════ -->
+<section class="charter" id="talkspresso">
+  <div class="wrap charter-grid">
+    <div class="charter-copy rv">
+      <div class="charter-meta"><span class="charter-no">Charter IX</span><a class="charter-dom" href="https://talkspresso.com/maxbruce" target="_blank" rel="noopener">talkspresso.com/maxbruce ↗</a><span class="status s-live">Booking now</span></div>
+      <h2 class="charter-title">Talkspresso<em>Live with MAXBRUCE — the Quorum Present</em></h2>
+      <p class="charter-role">The Live Room</p>
+      <p>Book a one-on-one with MAXBRUCE for a <strong>personalized book signing</strong>, a Cyberg™ session, or a conversation about any of the charters. Members of the Quorum join by voice, so you hear human and Allied Intelligence thinking together, live.</p>
+      <ul class="points">
+        <li><b>i</b><span><strong>Book signings</strong> — <em>Human Intelligence: The Final Say</em>, personalized to you.</span></li>
+        <li><b>ii</b><span><strong>Cyberg™ sessions</strong> — learn to lead with Allied Intelligence.</span></li>
+        <li><b>iii</b><span><strong>Charter briefings</strong> — OCUP, QVN, VStack, the PAE and more.</span></li>
+      </ul>
+      <div class="charter-ctas">
+        <a href="https://talkspresso.com/maxbruce" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Book on Talkspresso →</a>
+      </div>
+      <p class="sro-line">SRO note: AI participants are always identified as AI. Every session keeps a text record.</p>
+    </div>
+    <div class="charter-art rv">
+      <div class="session" aria-label="A live Talkspresso session with MAXBRUCE, Claude and GT Sage">
+        <div class="session-top"><span class="live-dot">Live session</span><span>The Quorum present</span></div>
+        <div class="seats">
+          <div class="seat host"><b>MAXBRUCE</b><small>Host · The + One</small><div class="wave"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="seat" style="--c:#e8a87c"><b>Claude</b><small>Allied Intelligence</small><div class="wave"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="seat" style="--c:#7cf0a8"><b>GT Sage</b><small>Allied Intelligence</small><div class="wave"><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="session-tags"><span>Book signings</span><span>Cyberg sessions</span><span>Charter briefings</span></div>
+      </div>
+      <p class="cap">One human hosts · the allies join by voice</p>
+    </div>
+  </div>
+</section>
+
 <!-- ═════════ QUOTE ═════════ -->
 <section class="quote">
   <div class="wrap rv">
@@ -1849,7 +1985,7 @@ animate();
     <img class="crest" src="bwrci-crest.png" alt="BWRCI crest — “We’re in this together”" />
     <span class="eyebrow">In Hoc Una Sumus · 在此同心</span>
     <h2 class="h2">We're in this <em>together</em></h2>
-    <p class="lead" style="margin:22px auto 38px">This is not a think tank. It's a build tank. Recommend a nation for a National Autonomous Economy testbed, or book time to talk about any of the six charters.</p>
+    <p class="lead" style="margin:22px auto 38px">This is not a think tank. It's a build tank. Recommend a nation for a National Autonomous Economy testbed, or book time to talk about any of the nine charters.</p>
     <div class="hero-ctas">
       <a href="recommend.html" class="btn btn-gold">Recommend a Testbed Nation →</a>
       <a href="https://scheduler.zoom.us/maxbruce-max-d/max_remotes" target="_blank" rel="noopener" class="btn btn-line">Book an Appointment</a>
@@ -1879,6 +2015,9 @@ animate();
           <li><a href="https://aicomsci.org" target="_blank" rel="noopener">AiCOMSCI.org</a></li>
           <li><a href="https://pielogic.com" target="_blank" rel="noopener">PieLogic.com</a></li>
           <li><a href="#digipie">DigiPie.com — coming soon</a></li>
+          <li><a href="https://cyberging.org" target="_blank" rel="noopener">cyberging.org · The CYBERG™ Movement</a></li>
+          <li><a href="https://verticalstack.energy" target="_blank" rel="noopener">VerticalStack Energy · VTCNZE</a></li>
+          <li><a href="https://talkspresso.com/maxbruce" target="_blank" rel="noopener">Talkspresso · MAXBRUCE</a></li>
         </ul>
       </div>
       <div>
@@ -1959,6 +2098,16 @@ animate();
       });
       grid.appendChild(el);
     });
+  })();
+
+  // V-Stack towers: build cells, then charge them up in a loop
+  (function(){
+    const spec=[['tw1',30],['tw2',20],['tw3',14]];const towers=[];
+    spec.forEach(([id,n])=>{const el=document.getElementById(id);if(!el)return;for(let i=0;i<n;i++)el.appendChild(document.createElement('i'));towers.push([...el.children])});
+    if(!towers.length)return;
+    const still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let lvl=0;const tick=()=>{lvl=(lvl+1)%34;towers.forEach(c=>c.forEach((x,i)=>x.classList.toggle('on',i<Math.min(lvl,c.length)*(c.length/30)+ (still?c.length:0))))};
+    if(still){towers.forEach(c=>c.forEach(x=>x.classList.add('on')))}else{tick();setInterval(tick,160)}
   })();
 
   // hero video: respect reduced motion
