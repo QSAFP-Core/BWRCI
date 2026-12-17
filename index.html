@@ -403,6 +403,18 @@
     .rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
     .rv.in{opacity:1;transform:none}
     @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+    /* ── INDEPENDENCE & ATTRIBUTION PILL ── */
+    .ia{margin:26px auto 0;display:flex;flex-direction:column;align-items:center;max-width:760px}
+    .ia-pill{display:inline-flex;align-items:center;gap:14px;padding:9px 26px 9px 10px;border-radius:999px;border:1px solid rgba(246,242,232,0.16);background:rgba(0,10,30,0.55);backdrop-filter:blur(8px);color:var(--white);font-family:var(--sans);font-weight:600;font-size:.8rem;letter-spacing:.26em;text-transform:uppercase;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+    .ia-pill:hover,.ia-pill:focus-visible,.ia-pill[aria-expanded="true"]{border-color:var(--gold);color:var(--gold-hi);background:rgba(0,10,30,0.8);outline:none}
+    .ia-i{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;border:1px solid rgba(246,242,232,0.35);font-family:var(--serif);font-style:italic;font-weight:700;font-size:1.05rem;letter-spacing:0;text-transform:none}
+    .ia-pill[aria-expanded="true"] .ia-i{border-color:var(--gold)}
+    .ia-panel{margin-top:14px;text-align:left;background:rgba(3,13,36,0.92);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 26px;font-size:.92rem;line-height:1.65;color:var(--dim);box-shadow:0 20px 60px rgba(0,0,0,0.5)}
+    .ia-panel p{margin-bottom:10px}
+    .ia-panel strong{color:var(--white);font-weight:500}
+    .ia-panel .ia-sign{margin:6px 0 0;text-align:center;font-family:var(--serif);font-style:italic;color:var(--gold);letter-spacing:.14em}
+    @media (max-width:520px){.ia-pill{font-size:.68rem;letter-spacing:.16em;padding-right:18px}.ia-panel{padding:18px}}
   </style>
 </head>
 <body>
@@ -424,7 +436,6 @@
       <a href="#cybergs">Cybergs</a>
       <a href="#vtcnze">VStack</a>
       <a href="#talkspresso">Talkspresso</a>
-      <a href="statements/">Statements</a>
       <a href="https://scheduler.zoom.us/maxbruce-max-d/max_remotes" target="_blank" rel="noopener" class="nav-cta">Appointments</a>
     </nav>
   </div>
@@ -450,6 +461,17 @@
     <div class="hero-ctas">
       <a href="#charters" class="btn btn-gold">Explore the Nine Charters ↓</a>
       <a href="#mandate" class="btn btn-line">What is an SRO?</a>
+    </div>
+    <div class="ia">
+      <button class="ia-pill" id="iaPill" type="button" aria-expanded="false" aria-controls="iaPanel">
+        <span class="ia-i" aria-hidden="true">i</span>Independence &amp; Attribution
+      </button>
+      <div class="ia-panel" id="iaPanel" role="region" aria-label="Independence and attribution" hidden>
+        <p><strong>BWRCI is an independent, author-organized coalition.</strong> The Quorum + One is an exercise in human&ndash;AI collaboration, not a corporate consortium or a standards or certification authority.</p>
+        <p>Naming an AI model or its developer &mdash; including Anthropic, OpenAI, xAI, Google and Moonshot AI &mdash; does not imply that the developer sponsored, endorsed, approved or participated institutionally in BWRCI or any of its charters. AI contributions are not official developer positions or verified scientific evidence.</p>
+        <p>Every public claim is labeled as demonstrated, simulated or proposed. Selection, editorial judgment, verification and responsibility remain human.</p>
+        <p class="ia-sign">In Hoc Una Sumus</p>
+      </div>
     </div>
   </div>
   <p class="hero-note">Background: an AI-generated visualization of the people-first network. You are the center of it.</p>
@@ -2025,8 +2047,6 @@ animate();
         <h5>Connect</h5>
         <ul>
           <li><a href="https://scheduler.zoom.us/maxbruce-max-d/max_remotes" target="_blank" rel="noopener">Book an appointment</a></li>
-          <li><a href="statements/">Statements · positions &amp; responses</a></li>
-          <li><a href="statements/2026-12-14-ai-safety-cant-wait/">Latest: AI Safety Can't Wait. BWRCI Agrees.</a></li>
           <li><a href="recommend.html">Recommend a testbed nation</a></li>
           <li><a href="https://x.com/bwrci_qsafp" target="_blank" rel="noopener">X · @bwrci_qsafp</a></li>
           <li><a href="https://github.com/QSAFP-Core/qsafp-open-core" target="_blank" rel="noopener">GitHub · QSAFP open core</a></li>
@@ -2050,6 +2070,12 @@ animate();
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
   burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
   links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');burger.setAttribute('aria-expanded','false')}));
+
+  // independence & attribution pill
+  (function(){
+    const b=document.getElementById('iaPill'),p=document.getElementById('iaPanel');if(!b||!p)return;
+    b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));p.hidden=o});
+  })();
 
   // reveal
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
